@@ -1,0 +1,5 @@
+audio_file,speaker_id,duration,text
+sample1.wav,spk001,3.5,안녕하세요
+sample2.wav,spk002,4.2,반갑습니다
+sample3.wav,spk003,2.8,감사합니다
+sample3.wav,spk003,2.8,감사합니다
